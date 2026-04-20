@@ -1,0 +1,6 @@
+data/raw/*.tif 
+data/raw/*.csv 
+__pycache__/ 
+.env 
+*.egg-info/ 
+.ipynb_checkpoints/ 
