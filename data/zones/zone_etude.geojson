@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Parcelle_Gharb_1",
+        "culture": "blé",
+        "superficie_ha": 150
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-6.35, 34.55],
+            [-6.20, 34.55],
+            [-6.20, 34.45],
+            [-6.35, 34.45],
+            [-6.35, 34.55]
+          ]
+        ]
+      }
+    }
+  ]
+}
